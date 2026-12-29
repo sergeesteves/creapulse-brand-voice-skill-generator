@@ -127,7 +127,7 @@ Le secret `WP_TOKEN_SECRET` = `CREAPULSE_TOOLS_TOKEN_SECRET` côté WordPress. V
 | `WP_BASE_URL` | `https://www.creapulse.fr` | site du porte-monnaie et de `tool-event` (staging pour la recette) |
 | `CREAPULSE_CREDITS_SECRET_VOIX` | (vide) | secret partagé avec WordPress, 32 caractères au moins ; sans lui, l'outil refuse de lancer |
 | `CREDITS_TOOL_SLUG` / `CREDITS_TIER` | `voix` / `generation` | outil et palier débités ; le **prix** se règle dans wp-admin → Crédits |
-| `LLM_MODEL` / `LLM_TEMPERATURE` | `openai/gpt-5.4-mini` / 0.2 | choix du modèle dans omniroute ; T° basse = mêmes URLs → même profil |
+| `LLM_MODEL` / `LLM_TEMPERATURE` | `openrouter/openai/gpt-5.4-mini` / 0.2 | choix du modèle dans omniroute (via OpenRouter : OpenAI en direct est coupé depuis le 2026-12-29) ; T° basse = mêmes URLs → même profil |
 | `MAX_GUIDE_CHARS` | 5000 | plafond du guide 5 axes, garanti par le code (voir ci-dessous) |
 | `FREE_RETENTION_MONTHS` | 3 | conservation d'un profil dans l'historique, sans niveau PMPro |
 | `LEVEL_RETENTION_MONTHS` | (vide) | conservation par niveau, `niveau:mois` séparés par des virgules (ex. `5:6,7:12`) ; `0` = sans limite ; le niveau le plus généreux l'emporte |
