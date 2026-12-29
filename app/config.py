@@ -80,7 +80,7 @@ class Settings:
     # --- LLM via omniroute (OpenAI-compatible) ---
     llm_base_url: str = os.getenv("LLM_BASE_URL", "https://omniroute.creapulse.fr/api/v1").rstrip("/")
     llm_api_key: str = os.getenv("LLM_API_KEY", "")
-    llm_model: str = os.getenv("LLM_MODEL", "openai/gpt-5.4-mini")
+    llm_model: str = os.getenv("LLM_MODEL", "openrouter/openai/gpt-5.4-mini")
     llm_temperature: float = _float("LLM_TEMPERATURE", 0.2)
     llm_timeout_s: float = _float("LLM_TIMEOUT_S", 120.0)
     llm_max_output_tokens: int = _int("LLM_MAX_OUTPUT_TOKENS", 2500)
